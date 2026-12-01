@@ -29,3 +29,19 @@ retryCount = retryCount + 1;
 console.log(`Updated Retry Count: ${retryCount}`); 
 
 // This line prints the updated value of retryCount to the console, confirming that the reassignment was successful.
+
+let myName = "John Doe"; // Inferring the type of myName as string based on the assigned value.
+console.log('My Name: ' + myName);
+
+const config = { retryLimit: 2 };
+config.retryLimit = 3; // allowed
+console.log(`Updated Config Retry Limit: ${config.retryLimit}`); // prints 3
+
+// config = { retryLimit: 3 }; // error: reassigns config
+
+if (retryCount === 0) {
+  const retryMessage = `Retry ${retryCount}`;
+  console.log(retryMessage);
+}
+
+// retryMessage is not available here
